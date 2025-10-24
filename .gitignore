@@ -1,0 +1,14 @@
+# Python virtual environment
+venv/
+__pycache__/
+*.pyc
+
+# VSCode or editor configs
+.vscode/
+*.swp
+
+# Mac/Linux hidden files
+.DS_Store
+
+# Log files
+*.log
